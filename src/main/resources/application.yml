@@ -5,3 +5,4 @@ server:
 spring:
   main:
     banner-mode: off
+    lazy-initialization: true
