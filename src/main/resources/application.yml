@@ -6,12 +6,3 @@ spring:
   main:
     banner-mode: off
     lazy-initialization: true
-
-security:
-  jwt:
-    secret: ${JWT_SECRET:12345678901234567890123456789012}
-    expiration-seconds: ${JWT_EXPIRATION_SECONDS:43200}
-  admin:
-    username: ${ADMIN_USERNAME:admin}
-    # default password is: admin123
-    password-hash: ${ADMIN_PASSWORD_HASH:$2a$10$qQM8DR7Kq6yn9J8Mz0HkVuV2b8vNccA0j2PD7WvyaManIeZDV4SSW}
